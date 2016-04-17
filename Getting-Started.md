@@ -1,4 +1,3 @@
-#Getting started
 First download and install voxelmaven if you haven't already using the instructions here: [https://github.com/rcpedersen/voxelmaven](https://github.com/rcpedersen/voxelmaven)
 ##Creating your own shape 
 Make a new class file named MyAwesomeShape.java in the folder src/main/java/shape. 
