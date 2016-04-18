@@ -26,28 +26,27 @@ public class MyAwesomeShape extends Shape {
 In this example we'll be making a sphere. 
 Let's add a constructor argument so the user can provide a radius for our sphere. 
 ```
-	int radius;
-
-	public MyAwesomeShape(int radius) {
-		this.radius = radius;
-	}
+int radius;
+public MyAwesomeShape(int radius) {
+	this.radius = radius;
+}
 ```
 
 Next we'll fill out the inShape method. This method will be called many times with a bunch of different points. It will need to return true if the point provided is inside the shape, and false if it is outside of the shape. 
 For a sphere, if a point's distance to the center is less than the radius of the sphere, it's inside. Otherwise it's outside. Our sphere is centered at (0,0,0). With that in mind, our inShape method will look like this
 ```
-	@Override
-	public boolean inShape(Point3d point) {
-		return point.distance(new Point3d(0, 0, 0)) <= radius;
-	}
+@Override
+public boolean inShape(Point3d point) {
+	return point.distance(new Point3d(0, 0, 0)) <= radius;
+}
 ```
 
 Finally, we'll fill in the getBounds method. This method returns the bounds of our shape. The getBounds method should always return a double array with 6 elements. In order, these represent {xmin, xmax, ymin, ymax, zmin, zmax} of your shape. For our sphere centered at (0,0,0) the getBounds method will look like this: 
 ```
-	@Override
-	public double[] getBounds() {
-		return new double[] { -radius, radius, -radius, radius, -radius, radius };
-	}
+@Override
+public double[] getBounds() {
+	return new double[] { -radius, radius, -radius, radius, -radius, radius };
+}
 ```
 
 Next: Creating a runner class
