@@ -21,4 +21,5 @@ This creates an instance of your sphere with radius 100. Then it passes it into 
 Run MyAwesomeShapeRunner. It should produce a file in src/main/resources that looks like this: 
 ![](https://github.com/rcpedersen/voxelmaven/blob/master/img/sphere.png)
 ##Up next
-Adding and subtracting objects
+
+[3: Adding and subtracting objects](https://github.com/rcpedersen/voxelmaven/wiki/3:-Adding-and-Subtracting-Objects)
