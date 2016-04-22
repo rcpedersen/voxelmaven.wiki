@@ -48,5 +48,5 @@ public double[] getBounds() {
 	return new double[] { -radius, radius, -radius, radius, -radius, radius };
 }
 ```
-
-Next: Please see the [2: Creating a runner class](https://github.com/rcpedersen/voxelmaven/wiki/2:-Creating-a-runner-class-and-running)
+##Up next
+[2: Creating a runner class](https://github.com/rcpedersen/voxelmaven/wiki/2:-Creating-a-runner-class-and-running)
