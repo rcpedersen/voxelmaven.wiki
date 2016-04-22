@@ -49,4 +49,4 @@ public double[] getBounds() {
 }
 ```
 
-Next: Creating a runner class
+Next: Please see the [2: Creating a runner class](https://github.com/rcpedersen/voxelmaven/wiki/2:-Creating-a-runner-class-and-running)
