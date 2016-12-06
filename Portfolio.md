@@ -1,1 +1,1 @@
-![](https://github.com/rcpedersen/voxelmaven/blob/master/img/sample1.png)
+![](https://github.com/rcpedersen/voxelmaven/blob/master/img/sample1.jpg)
